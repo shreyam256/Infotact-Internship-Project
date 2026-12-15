@@ -4,3 +4,24 @@ __pycache__/
 *.pyc
 .env
 .vscode/
+venv/
+frontend/node_modules/
+
+# Raw video datasets
+src/dataset/raw/*.tfrecords
+src/dataset/raw/*.mp4
+# Virtual environment
+venv/
+
+# Raw video datasets
+src/dataset/raw/
+
+# Processed video frames
+src/dataset/processed/
+
+# Extracted frames
+src/dataset/frames/
+
+# Python cache
+__pycache__/
+*.pyc
